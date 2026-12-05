@@ -1,2 +1,23 @@
 # Aadat-by-three-bros
-A business website developed using HTML and CSS.
+
+## Description
+
+This is a business website developed as part of our ICT project. The website provides information about our business, its products or services, and contact details.
+
+## Technologies Used
+
+- HTML
+- CSS
+
+## Website Features
+
+- Home Page
+- Products/Services Page
+- About Page
+- Contact Page
+
+## Group Members
+
+1. Muhammad Ahmad Asghar - 26F-3101
+2. Hassan Azmat - 26F-3089
+3. Abdullah Sarfaraz - 26F-3095
