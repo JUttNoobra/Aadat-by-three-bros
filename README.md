@@ -12,7 +12,8 @@ This is a business website developed as part of our ICT project. The website pro
 ## Website Features
 
 - Home Page
-- Products/Services Page
+- Products
+- Testimonials
 - About Page
 - Contact Page
 
