@@ -1,0 +1,56 @@
+/* Hero Section */
+.hero {
+    min-height: 86vh;
+    background: url('hero.jpg') center/cover no-repeat;
+    position: relative;
+}
+
+.hero-overlay {
+    background: linear-gradient(90deg, rgba(24, 15, 11, 0.82), rgba(24, 15, 11, 0.35));
+    min-height: 86vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fffaf4;
+    padding: 40px 20px;
+}
+
+.hero-text {
+    max-width: 760px;
+}
+
+.hero-text h1 {
+    font-size: clamp(2.4rem, 5vw, 4.3rem);
+    line-height: 1.15;
+    margin-bottom: 20px;
+    letter-spacing: 0.3px;
+}
+
+.hero-text p {
+    font-size: 1.15rem;
+    margin-bottom: 30px;
+    color: #f0e4d7;
+}
+
+.hero-text span {
+    color: #e0b27d;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .hero,
+    .hero-overlay {
+        min-height: 72vh;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-text h1 {
+        font-size: 2.25rem;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+}
